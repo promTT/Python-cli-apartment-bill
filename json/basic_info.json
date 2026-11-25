@@ -3,8 +3,8 @@
     "apartment_address": "บ้านเลขที่ 3 ซ.74/1 แขวงบางบอน เขตบางบอน กทม. 10150",
     "phone": "0814304480",
     "email": "praphat.aphartment@gmail.com",
-    "billing_month": "10/2569",
-    "bill_date": "25/10/2569",
+    "billing_month": "11/2569",
+    "bill_date": "25/11/2569",
     "water_rate": 15.0,
     "electric_rate": 5,
     "room_water_rates": {},
@@ -25,7 +25,7 @@
             "maintenance_fee": 350.0
         },
         "104/1": {
-            "room_price": 2600.0,
+            "room_price": 2500.0,
             "maintenance_fee": 350.0
         },
         "105/1": {
@@ -239,7 +239,7 @@
             "maintenance_fee": 350.0
         },
         "410/1": {
-            "room_price": 2200.0,
+            "room_price": 2000.0,
             "maintenance_fee": 350.0
         },
         "411/1": {
@@ -259,7 +259,7 @@
             "maintenance_fee": 350.0
         },
         "415/1": {
-            "room_price": 2000.0,
+            "room_price": 2200.0,
             "maintenance_fee": 350.0
         },
         "101/2": {

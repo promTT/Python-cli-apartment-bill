@@ -38,7 +38,7 @@ This is not a SaaS product, a tenant portal, or something intended to be install
 Run from the repository root:
 
 ```bash
-python -m src.main
+python3.13 -m src.main
 ```
 
 The menu is ordered to match the real billing sequence, so the steps are hard to do out of order.
