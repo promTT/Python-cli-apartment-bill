@@ -149,3 +149,6 @@ Thumbs.db
 # IDEs / Editors
 .vscode/
 .idea/
+
+# Local archive data (not tracked)
+archive/
