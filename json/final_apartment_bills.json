@@ -6,21 +6,21 @@
     "rooms": [
         {
             "unit_number": "101/1",
-            "invoice_id": "INV256911000001",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000001",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 101/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 101/1 เดือน 12/2569",
                     "amount": 2500.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (379-373=6)",
-                    "amount": 90.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (386-379=7)",
+                    "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (314-9905=409)",
-                    "amount": 3067.5
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (718-314=404)",
+                    "amount": 3030.0
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -30,21 +30,21 @@
         },
         {
             "unit_number": "102/1",
-            "invoice_id": "INV256911000002",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000002",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 102/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 102/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2099-2086=13)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (2112-2099=13)",
                     "amount": 195.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4731-4680=51)",
-                    "amount": 255
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4784-4731=53)",
+                    "amount": 265
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -54,21 +54,21 @@
         },
         {
             "unit_number": "103/1",
-            "invoice_id": "INV256911000003",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000003",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 103/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 103/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1902-1897=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (1910-1902=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3139-3095=44)",
-                    "amount": 220
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3188-3139=49)",
+                    "amount": 245
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -78,21 +78,21 @@
         },
         {
             "unit_number": "104/1",
-            "invoice_id": "INV256911000004",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000004",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 104/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 104/1 เดือน 12/2569",
                     "amount": 2500.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (782-780=2)",
-                    "amount": 30.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (788-782=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9368-9356=12)",
-                    "amount": 60
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9421-9368=53)",
+                    "amount": 265
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -102,21 +102,21 @@
         },
         {
             "unit_number": "105/1",
-            "invoice_id": "INV256911000005",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000005",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 105/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 105/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (333-325=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (337-333=4)",
+                    "amount": 60.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4450-4398=52)",
-                    "amount": 260
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4486-4450=36)",
+                    "amount": 180
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -130,21 +130,21 @@
         },
         {
             "unit_number": "106/1",
-            "invoice_id": "INV256911000006",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000006",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 106/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 106/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (49-46=3)",
-                    "amount": 45.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (55-49=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7188-7137=51)",
-                    "amount": 255
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7236-7188=48)",
+                    "amount": 240
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -158,21 +158,21 @@
         },
         {
             "unit_number": "107/1",
-            "invoice_id": "INV256911000007",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000007",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 107/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 107/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (418-411=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (424-418=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2071-2008=63)",
-                    "amount": 315
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2135-2071=64)",
+                    "amount": 320
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -186,21 +186,21 @@
         },
         {
             "unit_number": "108/1",
-            "invoice_id": "INV256911000008",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000008",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 108/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 108/1 เดือน 12/2569",
                     "amount": 3500.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2987-2965=22)",
-                    "amount": 330.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (3015-2987=28)",
+                    "amount": 420.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2716-2450=266)",
-                    "amount": 1330
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2998-2716=282)",
+                    "amount": 1410
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -214,20 +214,20 @@
         },
         {
             "unit_number": "109/1",
-            "invoice_id": "INV256911000009",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000009",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 109/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 109/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (0-0=0)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (0-0=0)",
                     "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (0-0=0)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (0-0=0)",
                     "amount": 0
                 },
                 {
@@ -238,21 +238,21 @@
         },
         {
             "unit_number": "110/1",
-            "invoice_id": "INV256911000010",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000010",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 110/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 110/1 เดือน 12/2569",
                     "amount": 2400.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (180-168=12)",
-                    "amount": 180.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (193-180=13)",
+                    "amount": 195.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3750-3693=57)",
-                    "amount": 285
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3813-3750=63)",
+                    "amount": 315
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -262,21 +262,21 @@
         },
         {
             "unit_number": "111/1",
-            "invoice_id": "INV256911000011",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000011",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 111/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 111/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (25-18=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (36-25=11)",
+                    "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4987-4944=43)",
-                    "amount": 215
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (5050-4987=63)",
+                    "amount": 315
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -286,21 +286,21 @@
         },
         {
             "unit_number": "112/1",
-            "invoice_id": "INV256911000012",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000012",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 112/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 112/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (3260-3241=19)",
-                    "amount": 285.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (3277-3260=17)",
+                    "amount": 255.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6894-6843=51)",
-                    "amount": 255
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6958-6894=64)",
+                    "amount": 320
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -310,21 +310,21 @@
         },
         {
             "unit_number": "113/1",
-            "invoice_id": "INV256911000013",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000013",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 113/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 113/1 เดือน 12/2569",
                     "amount": 2400.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (796-790=6)",
-                    "amount": 90.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (808-796=12)",
+                    "amount": 180.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (5845-5829=16)",
-                    "amount": 80
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (5884-5845=39)",
+                    "amount": 195
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -334,21 +334,21 @@
         },
         {
             "unit_number": "114/1",
-            "invoice_id": "INV256911000014",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000014",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 114/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 114/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (372-363=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (384-372=12)",
+                    "amount": 180.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (526-481=45)",
-                    "amount": 225
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (566-526=40)",
+                    "amount": 200
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -358,20 +358,20 @@
         },
         {
             "unit_number": "115/1",
-            "invoice_id": "INV256911000015",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000015",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 115/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 115/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (702-687=15)",
-                    "amount": 225.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (716-702=14)",
+                    "amount": 210.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (699-626=73)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (772-699=73)",
                     "amount": 365
                 },
                 {
@@ -382,21 +382,21 @@
         },
         {
             "unit_number": "201/1",
-            "invoice_id": "INV256911000016",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000016",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 201/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 201/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (570-561=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (578-570=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7084-7006=78)",
-                    "amount": 390
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7195-7084=111)",
+                    "amount": 555
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -414,20 +414,20 @@
         },
         {
             "unit_number": "202/1",
-            "invoice_id": "INV256911000017",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000017",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 202/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 202/1 เดือน 12/2569",
                     "amount": 1900.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2238-2227=11)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (2249-2238=11)",
                     "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1635-1554=81)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1716-1635=81)",
                     "amount": 405
                 },
                 {
@@ -438,21 +438,21 @@
         },
         {
             "unit_number": "203/1",
-            "invoice_id": "INV256911000018",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000018",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 203/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 203/1 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (326-313=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (337-326=11)",
+                    "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8191-8136=55)",
-                    "amount": 275
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8240-8191=49)",
+                    "amount": 245
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -462,21 +462,21 @@
         },
         {
             "unit_number": "204/1",
-            "invoice_id": "INV256911000019",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000019",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 204/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 204/1 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (432-429=3)",
-                    "amount": 45.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (434-432=2)",
+                    "amount": 30.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7001-6936=65)",
-                    "amount": 325
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7055-7001=54)",
+                    "amount": 270
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -486,21 +486,21 @@
         },
         {
             "unit_number": "205/1",
-            "invoice_id": "INV256911000020",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000020",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 205/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 205/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (957-944=13)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (970-957=13)",
                     "amount": 195.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9846-9841=5)",
-                    "amount": 25
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9883-9846=37)",
+                    "amount": 185
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -510,21 +510,21 @@
         },
         {
             "unit_number": "206/1",
-            "invoice_id": "INV256911000021",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000021",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 206/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 206/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (892-881=11)",
-                    "amount": 165.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (905-892=13)",
+                    "amount": 195.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2287-2211=76)",
-                    "amount": 380
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2353-2287=66)",
+                    "amount": 330
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -538,21 +538,21 @@
         },
         {
             "unit_number": "207/1",
-            "invoice_id": "INV256911000022",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000022",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 207/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 207/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1578-1578=0)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (1578-1578=0)",
                     "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9195-9157=38)",
-                    "amount": 190
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9241-9195=46)",
+                    "amount": 230
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -566,21 +566,21 @@
         },
         {
             "unit_number": "208/1",
-            "invoice_id": "INV256911000023",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000023",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 208/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 208/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (226-189=37)",
-                    "amount": 555.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (262-226=36)",
+                    "amount": 540.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2939-2878=61)",
-                    "amount": 305
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2997-2939=58)",
+                    "amount": 290
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -590,140 +590,20 @@
         },
         {
             "unit_number": "209/1",
-            "invoice_id": "INV256911000024",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000024",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 209/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 209/1 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (718-712=6)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (724-718=6)",
                     "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (5-9931=74)",
-                    "amount": 370
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "210/1",
-            "invoice_id": "INV256911000025",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 210/1 เดือน 11/2569",
-                    "amount": 2100.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (372-361=11)",
-                    "amount": 165.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6298-6224=74)",
-                    "amount": 370
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "211/1",
-            "invoice_id": "INV256911000026",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 211/1 เดือน 11/2569",
-                    "amount": 2100.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1847-1841=6)",
-                    "amount": 90.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1470-1410=60)",
-                    "amount": 300
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "212/1",
-            "invoice_id": "INV256911000027",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 212/1 เดือน 11/2569",
-                    "amount": 2100.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1730-1728=2)",
-                    "amount": 30.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2347-2297=50)",
-                    "amount": 250
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "213/1",
-            "invoice_id": "INV256911000028",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 213/1 เดือน 11/2569",
-                    "amount": 2100.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1372-1366=6)",
-                    "amount": 90.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8544-8496=48)",
-                    "amount": 240
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "214/1",
-            "invoice_id": "INV256911000029",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 214/1 เดือน 11/2569",
-                    "amount": 1900.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (4-0=4)",
-                    "amount": 60.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4071-3996=75)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (80-5=75)",
                     "amount": 375
                 },
                 {
@@ -733,21 +613,141 @@
             ]
         },
         {
-            "unit_number": "215/1",
-            "invoice_id": "INV256911000030",
-            "bill_date": "25/11/2569",
+            "unit_number": "210/1",
+            "invoice_id": "INV256912000025",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 215/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 210/1 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (180-174=6)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (384-372=12)",
+                    "amount": 180.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6368-6298=70)",
+                    "amount": 350
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "211/1",
+            "invoice_id": "INV256912000026",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 211/1 เดือน 12/2569",
+                    "amount": 2100.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (1851-1847=4)",
+                    "amount": 60.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1523-1470=53)",
+                    "amount": 265
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "212/1",
+            "invoice_id": "INV256912000027",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 212/1 เดือน 12/2569",
+                    "amount": 2100.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (1732-1730=2)",
+                    "amount": 30.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2389-2347=42)",
+                    "amount": 210
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "213/1",
+            "invoice_id": "INV256912000028",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 213/1 เดือน 12/2569",
+                    "amount": 2100.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (1379-1372=7)",
+                    "amount": 105.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8593-8544=49)",
+                    "amount": 245
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "214/1",
+            "invoice_id": "INV256912000029",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 214/1 เดือน 12/2569",
+                    "amount": 1900.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (13-4=9)",
+                    "amount": 135.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4149-4071=78)",
+                    "amount": 390
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "215/1",
+            "invoice_id": "INV256912000030",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 215/1 เดือน 12/2569",
+                    "amount": 2100.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (186-180=6)",
                     "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4598-4540=58)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4656-4598=58)",
                     "amount": 290
                 },
                 {
@@ -758,20 +758,20 @@
         },
         {
             "unit_number": "301/1",
-            "invoice_id": "INV256911000031",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000031",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 301/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 301/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2705-2695=10)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (2715-2705=10)",
                     "amount": 150.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7819-7802=17)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7836-7819=17)",
                     "amount": 85
                 },
                 {
@@ -782,21 +782,21 @@
         },
         {
             "unit_number": "302/1",
-            "invoice_id": "INV256911000032",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000032",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 302/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 302/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2333-2328=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2336-2333=3)",
+                    "amount": 45.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (134-56=78)",
-                    "amount": 390
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (214-134=80)",
+                    "amount": 400
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -806,20 +806,20 @@
         },
         {
             "unit_number": "303/1",
-            "invoice_id": "INV256911000033",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000033",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 303/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 303/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (110-102=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (117-110=7)",
+                    "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8968-8913=55)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9023-8968=55)",
                     "amount": 275
                 },
                 {
@@ -830,21 +830,21 @@
         },
         {
             "unit_number": "304/1",
-            "invoice_id": "INV256911000034",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000034",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 304/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 304/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (870-855=15)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (885-870=15)",
                     "amount": 225.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7167-7046=121)",
-                    "amount": 605
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7264-7167=97)",
+                    "amount": 485
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -854,21 +854,21 @@
         },
         {
             "unit_number": "305/1",
-            "invoice_id": "INV256911000035",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000035",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 305/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 305/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2349-2349=0)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (2349-2349=0)",
                     "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (563-541=22)",
-                    "amount": 110
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (584-563=21)",
+                    "amount": 105
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -878,21 +878,21 @@
         },
         {
             "unit_number": "306/1",
-            "invoice_id": "INV256911000036",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000036",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 306/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 306/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (490-478=12)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (502-490=12)",
                     "amount": 180.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2094-2017=77)",
-                    "amount": 385
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2169-2094=75)",
+                    "amount": 375
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -902,116 +902,20 @@
         },
         {
             "unit_number": "307/1",
-            "invoice_id": "INV256911000037",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000037",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 307/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 307/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2992-2985=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2998-2992=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2235-2153=82)",
-                    "amount": 410
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "308/1",
-            "invoice_id": "INV256911000038",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 308/1 เดือน 11/2569",
-                    "amount": 2200.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (674-662=12)",
-                    "amount": 180.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2911-2818=93)",
-                    "amount": 465
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "309/1",
-            "invoice_id": "INV256911000039",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 309/1 เดือน 11/2569",
-                    "amount": 2000.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (488-476=12)",
-                    "amount": 180.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3315-3237=78)",
-                    "amount": 390
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "310/1",
-            "invoice_id": "INV256911000040",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 310/1 เดือน 11/2569",
-                    "amount": 2000.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1817-1812=5)",
-                    "amount": 75.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2797-2765=32)",
-                    "amount": 160
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "311/1",
-            "invoice_id": "INV256911000041",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 311/1 เดือน 11/2569",
-                    "amount": 2000.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2408-2395=13)",
-                    "amount": 195.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7949-7869=80)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2315-2235=80)",
                     "amount": 400
                 },
                 {
@@ -1021,22 +925,118 @@
             ]
         },
         {
-            "unit_number": "312/1",
-            "invoice_id": "INV256911000042",
-            "bill_date": "25/11/2569",
+            "unit_number": "308/1",
+            "invoice_id": "INV256912000038",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 312/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 308/1 เดือน 12/2569",
+                    "amount": 2200.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (685-674=11)",
+                    "amount": 165.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3003-2911=92)",
+                    "amount": 460
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "309/1",
+            "invoice_id": "INV256912000039",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 309/1 เดือน 12/2569",
+                    "amount": 2000.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (501-488=13)",
+                    "amount": 195.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3395-3315=80)",
+                    "amount": 400
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "310/1",
+            "invoice_id": "INV256912000040",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 310/1 เดือน 12/2569",
+                    "amount": 2000.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (1820-1817=3)",
+                    "amount": 45.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2820-2797=23)",
+                    "amount": 115
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "311/1",
+            "invoice_id": "INV256912000041",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 311/1 เดือน 12/2569",
+                    "amount": 2000.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (2422-2408=14)",
+                    "amount": 210.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8035-7949=86)",
+                    "amount": 430
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "312/1",
+            "invoice_id": "INV256912000042",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 312/1 เดือน 12/2569",
                     "amount": 1800.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (222-214=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (231-222=9)",
+                    "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (5914-5842=72)",
-                    "amount": 360
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (5975-5914=61)",
+                    "amount": 305
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1046,21 +1046,21 @@
         },
         {
             "unit_number": "313/1",
-            "invoice_id": "INV256911000043",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000043",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 313/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 313/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (718-702=16)",
-                    "amount": 240.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (735-718=17)",
+                    "amount": 255.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1889-1818=71)",
-                    "amount": 355
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1961-1889=72)",
+                    "amount": 360
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1074,21 +1074,21 @@
         },
         {
             "unit_number": "314/1",
-            "invoice_id": "INV256911000044",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000044",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 314/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 314/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (77-76=1)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (78-77=1)",
                     "amount": 15.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (379-357=22)",
-                    "amount": 110
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (391-379=12)",
+                    "amount": 60
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1098,21 +1098,21 @@
         },
         {
             "unit_number": "315/1",
-            "invoice_id": "INV256911000045",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000045",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 315/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 315/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1090-1059=31)",
-                    "amount": 465.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (1119-1090=29)",
+                    "amount": 435.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1189-1031=158)",
-                    "amount": 790
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1346-1189=157)",
+                    "amount": 785
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1126,21 +1126,21 @@
         },
         {
             "unit_number": "401/1",
-            "invoice_id": "INV256911000046",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000046",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 401/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 401/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2070-2065=5)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (2075-2070=5)",
                     "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8578-8527=51)",
-                    "amount": 255
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8632-8578=54)",
+                    "amount": 270
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1150,116 +1150,20 @@
         },
         {
             "unit_number": "402/1",
-            "invoice_id": "INV256911000047",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000047",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 402/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 402/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2123-2107=16)",
-                    "amount": 240.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2137-2123=14)",
+                    "amount": 210.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1625-1564=61)",
-                    "amount": 305
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "403/1",
-            "invoice_id": "INV256911000048",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 403/1 เดือน 11/2569",
-                    "amount": 2000.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1842-1834=8)",
-                    "amount": 120.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4376-4327=49)",
-                    "amount": 245
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "404/1",
-            "invoice_id": "INV256911000049",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 404/1 เดือน 11/2569",
-                    "amount": 2000.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (209-201=8)",
-                    "amount": 120.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9984-9880=104)",
-                    "amount": 520
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "405/1",
-            "invoice_id": "INV256911000050",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 405/1 เดือน 11/2569",
-                    "amount": 2200.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (130-129=1)",
-                    "amount": 15.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3771-3749=22)",
-                    "amount": 110
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "406/1",
-            "invoice_id": "INV256911000051",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 406/1 เดือน 11/2569",
-                    "amount": 2000.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (218-201=17)",
-                    "amount": 255.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2864-2806=58)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1683-1625=58)",
                     "amount": 290
                 },
                 {
@@ -1269,22 +1173,118 @@
             ]
         },
         {
-            "unit_number": "407/1",
-            "invoice_id": "INV256911000052",
-            "bill_date": "25/11/2569",
+            "unit_number": "403/1",
+            "invoice_id": "INV256912000048",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 407/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 403/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1666-1653=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (1849-1842=7)",
+                    "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1979-1906=73)",
-                    "amount": 365
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4427-4376=51)",
+                    "amount": 255
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "404/1",
+            "invoice_id": "INV256912000049",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 404/1 เดือน 12/2569",
+                    "amount": 2000.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (219-209=10)",
+                    "amount": 150.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (97-9984=113)",
+                    "amount": 565
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "405/1",
+            "invoice_id": "INV256912000050",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 405/1 เดือน 12/2569",
+                    "amount": 2200.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (130-130=0)",
+                    "amount": 0.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3771-3771=0)",
+                    "amount": 0
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "406/1",
+            "invoice_id": "INV256912000051",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 406/1 เดือน 12/2569",
+                    "amount": 2000.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (236-218=18)",
+                    "amount": 270.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2921-2864=57)",
+                    "amount": 285
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "407/1",
+            "invoice_id": "INV256912000052",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 407/1 เดือน 12/2569",
+                    "amount": 2000.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (1677-1666=11)",
+                    "amount": 165.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2045-1979=66)",
+                    "amount": 330
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1294,20 +1294,20 @@
         },
         {
             "unit_number": "408/1",
-            "invoice_id": "INV256911000053",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000053",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 408/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 408/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (515-515=0)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (515-515=0)",
                     "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7275-7275=0)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7275-7275=0)",
                     "amount": 0
                 },
                 {
@@ -1318,21 +1318,21 @@
         },
         {
             "unit_number": "409/1",
-            "invoice_id": "INV256911000054",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000054",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 409/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 409/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (35-22=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (47-35=12)",
+                    "amount": 180.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4721-4696=25)",
-                    "amount": 125
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4742-4721=21)",
+                    "amount": 105
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1342,21 +1342,21 @@
         },
         {
             "unit_number": "410/1",
-            "invoice_id": "INV256911000055",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000055",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 410/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 410/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2338-2332=6)",
-                    "amount": 90.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2338-2338=0)",
+                    "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2605-2561=44)",
-                    "amount": 220
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2605-2605=0)",
+                    "amount": 0
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1366,21 +1366,21 @@
         },
         {
             "unit_number": "411/1",
-            "invoice_id": "INV256911000056",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000056",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 411/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 411/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (6-0=6)",
-                    "amount": 90.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (14-6=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7338-7249=89)",
-                    "amount": 445
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7395-7338=57)",
+                    "amount": 285
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1390,21 +1390,21 @@
         },
         {
             "unit_number": "412/1",
-            "invoice_id": "INV256911000057",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000057",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 412/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 412/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (444-429=15)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (459-444=15)",
                     "amount": 225.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2851-2759=92)",
-                    "amount": 460
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2945-2851=94)",
+                    "amount": 470
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1414,21 +1414,21 @@
         },
         {
             "unit_number": "413/1",
-            "invoice_id": "INV256911000058",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000058",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 413/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 413/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (400-396=4)",
-                    "amount": 60.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (405-400=5)",
+                    "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6620-6572=48)",
-                    "amount": 240
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6658-6620=38)",
+                    "amount": 190
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1438,21 +1438,21 @@
         },
         {
             "unit_number": "414/1",
-            "invoice_id": "INV256911000059",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000059",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 414/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 414/1 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2573-2555=18)",
-                    "amount": 270.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2584-2573=11)",
+                    "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7079-6966=113)",
-                    "amount": 565
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7185-7079=106)",
+                    "amount": 530
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1462,21 +1462,21 @@
         },
         {
             "unit_number": "415/1",
-            "invoice_id": "INV256911000060",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000060",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 415/1 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 415/1 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2299-2299=0)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (2299-2299=0)",
                     "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1274-1151=123)",
-                    "amount": 615
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1384-1274=110)",
+                    "amount": 550
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1486,21 +1486,21 @@
         },
         {
             "unit_number": "101/2",
-            "invoice_id": "INV256911000061",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000061",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 101/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 101/2 เดือน 12/2569",
                     "amount": 2500.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (638-616=22)",
-                    "amount": 330.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (658-638=20)",
+                    "amount": 300.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7016-6938=78)",
-                    "amount": 390
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7092-7016=76)",
+                    "amount": 380
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1510,68 +1510,20 @@
         },
         {
             "unit_number": "102/2",
-            "invoice_id": "INV256911000062",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000062",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 102/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 102/2 เดือน 12/2569",
                     "amount": 2400.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (637-624=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (647-637=10)",
+                    "amount": 150.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (270-220=50)",
-                    "amount": 250
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "103/2",
-            "invoice_id": "INV256911000063",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 103/2 เดือน 11/2569",
-                    "amount": 2400.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (680-664=16)",
-                    "amount": 240.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1471-1410=61)",
-                    "amount": 305
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "104/2",
-            "invoice_id": "INV256911000064",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 104/2 เดือน 11/2569",
-                    "amount": 2400.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (747-738=9)",
-                    "amount": 135.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (789-744=45)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (315-270=45)",
                     "amount": 225
                 },
                 {
@@ -1581,22 +1533,70 @@
             ]
         },
         {
-            "unit_number": "105/2",
-            "invoice_id": "INV256911000065",
-            "bill_date": "25/11/2569",
+            "unit_number": "103/2",
+            "invoice_id": "INV256912000063",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 105/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 103/2 เดือน 12/2569",
+                    "amount": 2400.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (694-680=14)",
+                    "amount": 210.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1517-1471=46)",
+                    "amount": 230
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "104/2",
+            "invoice_id": "INV256912000064",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 104/2 เดือน 12/2569",
+                    "amount": 2400.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (755-747=8)",
+                    "amount": 120.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (830-789=41)",
+                    "amount": 205
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "105/2",
+            "invoice_id": "INV256912000065",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 105/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (813-808=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (819-813=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9621-9586=35)",
-                    "amount": 175
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9671-9621=50)",
+                    "amount": 250
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1610,21 +1610,21 @@
         },
         {
             "unit_number": "106/2",
-            "invoice_id": "INV256911000066",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000066",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 106/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 106/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (208-201=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2036-208=1828)",
+                    "amount": 27420.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8351-8312=39)",
-                    "amount": 195
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8384-8351=33)",
+                    "amount": 165
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1638,21 +1638,21 @@
         },
         {
             "unit_number": "107/2",
-            "invoice_id": "INV256911000067",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000067",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 107/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 107/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (376-366=10)",
-                    "amount": 150.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (385-376=9)",
+                    "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3089-2971=118)",
-                    "amount": 590
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3203-3089=114)",
+                    "amount": 570
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1662,21 +1662,21 @@
         },
         {
             "unit_number": "108/2",
-            "invoice_id": "INV256911000068",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000068",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 108/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 108/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (930-892=38)",
-                    "amount": 570.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (951-930=21)",
+                    "amount": 315.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (5505-5311=194)",
-                    "amount": 970
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (5732-5505=227)",
+                    "amount": 1135
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1686,21 +1686,21 @@
         },
         {
             "unit_number": "109/2",
-            "invoice_id": "INV256911000069",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000069",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 109/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 109/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (973-955=18)",
-                    "amount": 270.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (993-973=20)",
+                    "amount": 300.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1307-1176=131)",
-                    "amount": 655
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1451-1307=144)",
+                    "amount": 720
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1710,21 +1710,21 @@
         },
         {
             "unit_number": "110/2",
-            "invoice_id": "INV256911000070",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000070",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 110/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 110/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2261-2242=19)",
-                    "amount": 285.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2279-2261=18)",
+                    "amount": 270.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4171-4044=127)",
-                    "amount": 635
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4312-4171=141)",
+                    "amount": 705
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1734,21 +1734,21 @@
         },
         {
             "unit_number": "111/2",
-            "invoice_id": "INV256911000071",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000071",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 111/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 111/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (319-302=17)",
-                    "amount": 255.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (333-319=14)",
+                    "amount": 210.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4310-4225=85)",
-                    "amount": 425
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4389-4310=79)",
+                    "amount": 395
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1762,21 +1762,21 @@
         },
         {
             "unit_number": "112/2",
-            "invoice_id": "INV256911000072",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000072",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 112/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 112/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (512-503=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (519-512=7)",
+                    "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (395-354=41)",
-                    "amount": 205
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (432-395=37)",
+                    "amount": 185
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1786,21 +1786,21 @@
         },
         {
             "unit_number": "113/2",
-            "invoice_id": "INV256911000073",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000073",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 113/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 113/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (378-369=9)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (387-378=9)",
                     "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2921-2847=74)",
-                    "amount": 370
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2996-2921=75)",
+                    "amount": 375
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1814,72 +1814,20 @@
         },
         {
             "unit_number": "114/2",
-            "invoice_id": "INV256911000074",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000074",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 114/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 114/2 เดือน 12/2569",
                     "amount": 2400.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (184-174=10)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (194-184=10)",
                     "amount": 150.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (701-601=100)",
-                    "amount": 500
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                },
-                {
-                    "description": "ค่าที่จอดรถ (Car park rate)",
-                    "amount": 400.0
-                }
-            ]
-        },
-        {
-            "unit_number": "115/2",
-            "invoice_id": "INV256911000075",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 115/2 เดือน 11/2569",
-                    "amount": 2200.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (684-679=5)",
-                    "amount": 75.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1369-1345=24)",
-                    "amount": 120
-                },
-                {
-                    "description": "ค่าส่วนกลาง (maintenance fee)",
-                    "amount": 350.0
-                }
-            ]
-        },
-        {
-            "unit_number": "201/2",
-            "invoice_id": "INV256911000076",
-            "bill_date": "25/11/2569",
-            "staff_name": "-----",
-            "charges": [
-                {
-                    "description": "ค่าเช่าห้อง (Room rate) 201/2 เดือน 11/2569",
-                    "amount": 2100.0
-                },
-                {
-                    "description": "ค่าน้ำ เดือน 11/2569 (516-505=11)",
-                    "amount": 165.0
-                },
-                {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9203-9104=99)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (800-701=99)",
                     "amount": 495
                 },
                 {
@@ -1893,22 +1841,74 @@
             ]
         },
         {
-            "unit_number": "202/2",
-            "invoice_id": "INV256911000077",
-            "bill_date": "25/11/2569",
+            "unit_number": "115/2",
+            "invoice_id": "INV256912000075",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 202/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 115/2 เดือน 12/2569",
+                    "amount": 2200.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (695-684=11)",
+                    "amount": 165.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1392-1369=23)",
+                    "amount": 115
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                }
+            ]
+        },
+        {
+            "unit_number": "201/2",
+            "invoice_id": "INV256912000076",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 201/2 เดือน 12/2569",
+                    "amount": 2100.0
+                },
+                {
+                    "description": "ค่าน้ำ เดือน 12/2569 (528-516=12)",
+                    "amount": 180.0
+                },
+                {
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9296-9203=93)",
+                    "amount": 465
+                },
+                {
+                    "description": "ค่าส่วนกลาง (maintenance fee)",
+                    "amount": 350.0
+                },
+                {
+                    "description": "ค่าที่จอดรถ (Car park rate)",
+                    "amount": 400.0
+                }
+            ]
+        },
+        {
+            "unit_number": "202/2",
+            "invoice_id": "INV256912000077",
+            "bill_date": "25/12/2569",
+            "staff_name": "-----",
+            "charges": [
+                {
+                    "description": "ค่าเช่าห้อง (Room rate) 202/2 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (338-325=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (353-338=15)",
+                    "amount": 225.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6433-6221=212)",
-                    "amount": 1060
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6640-6433=207)",
+                    "amount": 1035
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1922,21 +1922,21 @@
         },
         {
             "unit_number": "203/2",
-            "invoice_id": "INV256911000078",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000078",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 203/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 203/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (110-107=3)",
-                    "amount": 45.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (114-110=4)",
+                    "amount": 60.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4881-4835=46)",
-                    "amount": 230
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4933-4881=52)",
+                    "amount": 260
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1946,20 +1946,20 @@
         },
         {
             "unit_number": "204/2",
-            "invoice_id": "INV256911000079",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000079",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 204/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 204/2 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (715-707=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (721-715=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6871-6814=57)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6928-6871=57)",
                     "amount": 285
                 },
                 {
@@ -1970,21 +1970,21 @@
         },
         {
             "unit_number": "205/2",
-            "invoice_id": "INV256911000080",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000080",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 205/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 205/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (698-685=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (707-698=9)",
+                    "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1504-1426=78)",
-                    "amount": 390
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1549-1504=45)",
+                    "amount": 225
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -1994,21 +1994,21 @@
         },
         {
             "unit_number": "206/2",
-            "invoice_id": "INV256911000081",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000081",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 206/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 206/2 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (448-433=15)",
-                    "amount": 225.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (464-448=16)",
+                    "amount": 240.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (372-302=70)",
-                    "amount": 350
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (441-372=69)",
+                    "amount": 345
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2018,21 +2018,21 @@
         },
         {
             "unit_number": "207/2",
-            "invoice_id": "INV256911000082",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000082",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 207/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 207/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1003-998=5)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (1008-1003=5)",
                     "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2623-2597=26)",
-                    "amount": 130
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2648-2623=25)",
+                    "amount": 125
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2042,21 +2042,21 @@
         },
         {
             "unit_number": "208/2",
-            "invoice_id": "INV256911000083",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000083",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 208/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 208/2 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (2195-2186=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (2202-2195=7)",
+                    "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7778-7715=63)",
-                    "amount": 315
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7837-7778=59)",
+                    "amount": 295
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2070,20 +2070,20 @@
         },
         {
             "unit_number": "209/2",
-            "invoice_id": "INV256911000084",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000084",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 209/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 209/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (406-397=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (416-406=10)",
+                    "amount": 150.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7747-7675=72)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7819-7747=72)",
                     "amount": 360
                 },
                 {
@@ -2098,21 +2098,21 @@
         },
         {
             "unit_number": "210/2",
-            "invoice_id": "INV256911000085",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000085",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 210/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 210/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (431-426=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (435-431=4)",
+                    "amount": 60.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7901-7844=57)",
-                    "amount": 285
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7951-7901=50)",
+                    "amount": 250
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2126,21 +2126,21 @@
         },
         {
             "unit_number": "211/2",
-            "invoice_id": "INV256911000086",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000086",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 211/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 211/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (189-177=12)",
-                    "amount": 180.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (197-189=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1007-848=159)",
-                    "amount": 795
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1148-1007=141)",
+                    "amount": 705
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2150,21 +2150,21 @@
         },
         {
             "unit_number": "212/2",
-            "invoice_id": "INV256911000087",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000087",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 212/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 212/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (577-570=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (583-577=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9585-9556=29)",
-                    "amount": 145
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9612-9585=27)",
+                    "amount": 135
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2174,21 +2174,21 @@
         },
         {
             "unit_number": "213/2",
-            "invoice_id": "INV256911000088",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000088",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 213/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 213/2 เดือน 12/2569",
                     "amount": 2100.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (413-404=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (421-413=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9438-9291=147)",
-                    "amount": 735
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9583-9438=145)",
+                    "amount": 725
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2198,21 +2198,21 @@
         },
         {
             "unit_number": "214/2",
-            "invoice_id": "INV256911000089",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000089",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 214/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 214/2 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (137-134=3)",
-                    "amount": 45.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (142-137=5)",
+                    "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9762-9739=23)",
-                    "amount": 115
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9807-9762=45)",
+                    "amount": 225
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2222,21 +2222,21 @@
         },
         {
             "unit_number": "215/2",
-            "invoice_id": "INV256911000090",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000090",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 215/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 215/2 เดือน 12/2569",
                     "amount": 2300.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (17-15=2)",
-                    "amount": 30.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (22-17=5)",
+                    "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (287-281=6)",
-                    "amount": 30
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (306-287=19)",
+                    "amount": 95
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2246,21 +2246,21 @@
         },
         {
             "unit_number": "301/2",
-            "invoice_id": "INV256911000091",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000091",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 301/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 301/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (443-434=9)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (452-443=9)",
                     "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6164-6111=53)",
-                    "amount": 265
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6212-6164=48)",
+                    "amount": 240
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2270,21 +2270,21 @@
         },
         {
             "unit_number": "302/2",
-            "invoice_id": "INV256911000092",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000092",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 302/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 302/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1-0=1)",
-                    "amount": 15.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (1-1=0)",
+                    "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2570-2544=26)",
-                    "amount": 130
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2587-2570=17)",
+                    "amount": 85
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2294,21 +2294,21 @@
         },
         {
             "unit_number": "303/2",
-            "invoice_id": "INV256911000093",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000093",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 303/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 303/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (102-101=1)",
-                    "amount": 15.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (104-102=2)",
+                    "amount": 30.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8958-8921=37)",
-                    "amount": 185
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8992-8958=34)",
+                    "amount": 170
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2318,21 +2318,21 @@
         },
         {
             "unit_number": "304/2",
-            "invoice_id": "INV256911000094",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000094",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 304/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 304/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (341-331=10)",
-                    "amount": 150.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (350-341=9)",
+                    "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1653-1557=96)",
-                    "amount": 480
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1746-1653=93)",
+                    "amount": 465
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2342,21 +2342,21 @@
         },
         {
             "unit_number": "305/2",
-            "invoice_id": "INV256911000095",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000095",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 305/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 305/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (487-478=9)",
-                    "amount": 135.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (495-487=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (182-132=50)",
-                    "amount": 250
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (230-182=48)",
+                    "amount": 240
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2366,21 +2366,21 @@
         },
         {
             "unit_number": "306/2",
-            "invoice_id": "INV256911000096",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000096",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 306/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 306/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (595-583=12)",
-                    "amount": 180.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (610-595=15)",
+                    "amount": 225.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2400-2295=105)",
-                    "amount": 525
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2527-2400=127)",
+                    "amount": 635
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2390,21 +2390,21 @@
         },
         {
             "unit_number": "307/2",
-            "invoice_id": "INV256911000097",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000097",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 307/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 307/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (167-159=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (173-167=6)",
+                    "amount": 90.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8112-8066=46)",
-                    "amount": 230
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8142-8112=30)",
+                    "amount": 150
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2414,21 +2414,21 @@
         },
         {
             "unit_number": "308/2",
-            "invoice_id": "INV256911000098",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000098",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 308/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 308/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (339-331=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (350-339=11)",
+                    "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9373-9333=40)",
-                    "amount": 200
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9424-9373=51)",
+                    "amount": 255
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2438,21 +2438,21 @@
         },
         {
             "unit_number": "309/2",
-            "invoice_id": "INV256911000099",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000099",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 309/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 309/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (365-363=2)",
-                    "amount": 30.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (366-365=1)",
+                    "amount": 15.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (323-265=58)",
-                    "amount": 290
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (385-323=62)",
+                    "amount": 310
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2462,20 +2462,20 @@
         },
         {
             "unit_number": "310/2",
-            "invoice_id": "INV256911000100",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000100",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 310/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 310/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (457-450=7)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (464-457=7)",
                     "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7470-7399=71)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7541-7470=71)",
                     "amount": 355
                 },
                 {
@@ -2486,21 +2486,21 @@
         },
         {
             "unit_number": "311/2",
-            "invoice_id": "INV256911000101",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000101",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 311/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 311/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (209-204=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (213-209=4)",
+                    "amount": 60.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3910-3870=40)",
-                    "amount": 200
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3949-3910=39)",
+                    "amount": 195
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2510,21 +2510,21 @@
         },
         {
             "unit_number": "312/2",
-            "invoice_id": "INV256911000102",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000102",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 312/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 312/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1146-1142=4)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (1150-1146=4)",
                     "amount": 60.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (6510-6458=52)",
-                    "amount": 260
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (6547-6510=37)",
+                    "amount": 185
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2534,21 +2534,21 @@
         },
         {
             "unit_number": "313/2",
-            "invoice_id": "INV256911000103",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000103",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 313/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 313/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (850-837=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (865-850=15)",
+                    "amount": 225.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (505-457=48)",
-                    "amount": 240
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (554-505=49)",
+                    "amount": 245
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2558,21 +2558,21 @@
         },
         {
             "unit_number": "314/2",
-            "invoice_id": "INV256911000104",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000104",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 314/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 314/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (406-402=4)",
-                    "amount": 60.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (411-406=5)",
+                    "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4788-4717=71)",
-                    "amount": 355
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4849-4788=61)",
+                    "amount": 305
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2582,21 +2582,21 @@
         },
         {
             "unit_number": "315/2",
-            "invoice_id": "INV256911000105",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000105",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 315/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 315/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (493-483=10)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (503-493=10)",
                     "amount": 150.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2750-2694=56)",
-                    "amount": 280
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2798-2750=48)",
+                    "amount": 240
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2606,21 +2606,21 @@
         },
         {
             "unit_number": "401/2",
-            "invoice_id": "INV256911000106",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000106",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 401/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 401/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1160-1154=6)",
-                    "amount": 90.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (1174-1160=14)",
+                    "amount": 210.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4163-4083=80)",
-                    "amount": 400
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4240-4163=77)",
+                    "amount": 385
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2630,20 +2630,20 @@
         },
         {
             "unit_number": "402/2",
-            "invoice_id": "INV256911000107",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000107",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 402/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 402/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (297-287=10)",
-                    "amount": 150.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (306-297=9)",
+                    "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (4039-3945=94)",
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (4133-4039=94)",
                     "amount": 470
                 },
                 {
@@ -2654,21 +2654,21 @@
         },
         {
             "unit_number": "403/2",
-            "invoice_id": "INV256911000108",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000108",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 403/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 403/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (976-969=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (987-976=11)",
+                    "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8002-7916=86)",
-                    "amount": 430
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8087-8002=85)",
+                    "amount": 425
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2678,21 +2678,21 @@
         },
         {
             "unit_number": "404/2",
-            "invoice_id": "INV256911000109",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000109",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 404/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 404/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (3-3=0)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (3-3=0)",
                     "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (7150-7147=3)",
-                    "amount": 15
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (7150-7150=0)",
+                    "amount": 0
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2702,21 +2702,21 @@
         },
         {
             "unit_number": "405/2",
-            "invoice_id": "INV256911000110",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000110",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 405/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 405/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (580-562=18)",
-                    "amount": 270.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (596-580=16)",
+                    "amount": 240.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1722-1624=98)",
-                    "amount": 490
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1810-1722=88)",
+                    "amount": 440
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2726,21 +2726,21 @@
         },
         {
             "unit_number": "406/2",
-            "invoice_id": "INV256911000111",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000111",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 406/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 406/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (27-12=15)",
-                    "amount": 225.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (32-27=5)",
+                    "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3737-3564=173)",
-                    "amount": 865
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3864-3737=127)",
+                    "amount": 635
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2750,21 +2750,21 @@
         },
         {
             "unit_number": "407/2",
-            "invoice_id": "INV256911000112",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000112",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 407/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 407/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (87-86=1)",
-                    "amount": 15.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (87-87=0)",
+                    "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8113-8108=5)",
-                    "amount": 25
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8113-8113=0)",
+                    "amount": 0
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2774,21 +2774,21 @@
         },
         {
             "unit_number": "408/2",
-            "invoice_id": "INV256911000113",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000113",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 408/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 408/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (667-659=8)",
+                    "description": "ค่าน้ำ เดือน 12/2569 (675-667=8)",
                     "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2585-2516=69)",
-                    "amount": 345
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2646-2585=61)",
+                    "amount": 305
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2798,21 +2798,21 @@
         },
         {
             "unit_number": "409/2",
-            "invoice_id": "INV256911000114",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000114",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 409/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 409/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (822-802=20)",
-                    "amount": 300.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (833-822=11)",
+                    "amount": 165.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (3407-3365=42)",
-                    "amount": 210
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3432-3407=25)",
+                    "amount": 125
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2822,21 +2822,21 @@
         },
         {
             "unit_number": "410/2",
-            "invoice_id": "INV256911000115",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000115",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 410/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 410/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (213-208=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (217-213=4)",
+                    "amount": 60.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2955-2840=115)",
-                    "amount": 575
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (3072-2955=117)",
+                    "amount": 585
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2846,21 +2846,21 @@
         },
         {
             "unit_number": "411/2",
-            "invoice_id": "INV256911000116",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000116",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 411/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 411/2 เดือน 12/2569",
                     "amount": 2200.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (469-464=5)",
-                    "amount": 75.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (469-469=0)",
+                    "amount": 0.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (8054-8002=52)",
-                    "amount": 260
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (8054-8054=0)",
+                    "amount": 0
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2870,21 +2870,21 @@
         },
         {
             "unit_number": "412/2",
-            "invoice_id": "INV256911000117",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000117",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 412/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 412/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (387-379=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (396-387=9)",
+                    "amount": 135.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (9802-9700=102)",
-                    "amount": 510
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (9890-9802=88)",
+                    "amount": 440
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2894,21 +2894,21 @@
         },
         {
             "unit_number": "413/2",
-            "invoice_id": "INV256911000118",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000118",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 413/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 413/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (1059-1051=8)",
-                    "amount": 120.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (1066-1059=7)",
+                    "amount": 105.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1220-1110=110)",
-                    "amount": 550
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1304-1220=84)",
+                    "amount": 420
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2918,21 +2918,21 @@
         },
         {
             "unit_number": "414/2",
-            "invoice_id": "INV256911000119",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000119",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 414/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 414/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (442-435=7)",
-                    "amount": 105.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (447-442=5)",
+                    "amount": 75.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (2462-2365=97)",
-                    "amount": 485
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (2529-2462=67)",
+                    "amount": 335
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
@@ -2942,21 +2942,21 @@
         },
         {
             "unit_number": "415/2",
-            "invoice_id": "INV256911000120",
-            "bill_date": "25/11/2569",
+            "invoice_id": "INV256912000120",
+            "bill_date": "25/12/2569",
             "staff_name": "-----",
             "charges": [
                 {
-                    "description": "ค่าเช่าห้อง (Room rate) 415/2 เดือน 11/2569",
+                    "description": "ค่าเช่าห้อง (Room rate) 415/2 เดือน 12/2569",
                     "amount": 2000.0
                 },
                 {
-                    "description": "ค่าน้ำ เดือน 11/2569 (358-345=13)",
-                    "amount": 195.0
+                    "description": "ค่าน้ำ เดือน 12/2569 (366-358=8)",
+                    "amount": 120.0
                 },
                 {
-                    "description": "ค่าไฟฟ้า เดือน 11/2569 (1467-1390=77)",
-                    "amount": 385
+                    "description": "ค่าไฟฟ้า เดือน 12/2569 (1532-1467=65)",
+                    "amount": 325
                 },
                 {
                     "description": "ค่าส่วนกลาง (maintenance fee)",
